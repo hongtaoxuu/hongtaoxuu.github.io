@@ -19,7 +19,7 @@
   type: time_table
   contents:
     - title: ByteDance Seed, Research Intern
-      year: 2026.05 - now
+      year: 2026.05 - 2026.12
       description:
         - Omni pre-training infrastructure and Dataloader.
     - title: Meituan LongCat, Research Intern
@@ -30,7 +30,3 @@
       year: 2024.12 - 2025.07
       description:
         - Training infrastructure for Qwen and Wan.
-    - title: Alibaba Holding Group, Summer Intern
-      year: 2024.06 - 2024.08
-      description:
-        - LLM training infrastructure.
